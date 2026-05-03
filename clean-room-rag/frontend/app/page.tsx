@@ -220,10 +220,10 @@ export default function Home() {
     <main className="app-shell">
       <header className="app-header">
         <div className="brand">
-          <div className="brand-mark">CR</div>
+          <div className="brand-mark">SL</div>
           <div>
-            <div className="app-title">Clean Room RAG</div>
-            <div className="app-subtitle">Ask research questions. Get verified answers.</div>
+            <div className="app-title">SOURCELOCK</div>
+            <div className="app-subtitle">AI answers locked to your sources.</div>
           </div>
         </div>
         <div className={`health-badge ${healthCls}`}>{healthLabel}</div>

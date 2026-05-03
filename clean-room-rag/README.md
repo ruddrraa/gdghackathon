@@ -1,6 +1,6 @@
-# Clean Room RAG
+# SOURCELOCK
 
-A dual-mode RAG chat app running locally with a Next.js frontend and FastAPI backend.
+A privacy-first, fully offline RAG chat app. AI answers locked to your sources — running locally with a Next.js frontend and FastAPI backend.
 
 ## Prerequisites
 - Node.js 18+
